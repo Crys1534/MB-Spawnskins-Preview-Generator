@@ -1,0 +1,107 @@
+<!doctype html>
+<html>
+<head>
+  <title>Lector de Spawnskins MB</title>
+  <meta charset="utf-8">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: #f4f4f9;
+    }
+    .container {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    #results {
+      margin-top: 20px;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      background-color: #fafafa;
+      min-height: 50px;
+    }
+    ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+    .skin-item {
+      display: flex;
+      align-items: center;
+      padding: 15px 0;
+      border-bottom: 1px solid #eee;
+    }
+    .skin-item:last-child {
+      border-bottom: none;
+    }
+    .skin-preview {
+      width: 64px;
+      height: 64px;
+      object-fit: contain;
+      margin-right: 15px;
+      background-color: #e0e0e0;
+      border-radius: 4px;
+      image-rendering: pixelated; 
+    }
+    .skin-info a {
+      color: #0066cc;
+      text-decoration: none;
+      margin-right: 10px;
+    }
+    .skin-info a:hover {
+      text-decoration: underline;
+    }
+    .download-btn {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 5px 10px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 12px;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 5px;
+    }
+    .download-btn:hover {
+      background-color: #45a049;
+    }
+    .mass-download-btn {
+      background-color: #2196F3;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      text-align: center;
+      text-decoration: none;
+      display: block;
+      font-size: 14px;
+      font-weight: bold;
+      border-radius: 4px;
+      cursor: pointer;
+      margin: 15px 0;
+      width: 100%;
+    }
+    .mass-download-btn:hover {
+      background-color: #0b7dda;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Lector de Spawnskins</h1>
+    <p>Selecciona tu archivo .mbw para leer los IDs de las spawnskins.</p>
+    <input id="fileInput" type="file" accept=".mbw,.txt,.json">
+    
+    <div id="results">
+      <em>Esperando archivo...</em>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
